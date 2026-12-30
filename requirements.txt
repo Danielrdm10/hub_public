@@ -1,0 +1,16 @@
+pandas<3
+numpy
+matplotlib
+seaborn
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+python-dateutil
+html2image
+reportlab
+python-pptx
+openpyxl
+jinja2
+pyreadstat
+pyodbc
+requests
